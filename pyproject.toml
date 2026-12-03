@@ -44,7 +44,7 @@ parser5ka = [
     # human_requests 0.2.x импортирует typing.override (Python 3.12+)
     "typing-extensions>=4.4; python_version<'3.12'",
     # human_requests 0.2.x использует selectolax.parser (удалён в 1.0)
-    "selectolax>=0.3.21,<1",
+    "selectolax>=0.3.21,<2",
 ]
 ml = [
     "numpy>=1.26,<3",
